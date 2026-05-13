@@ -14,7 +14,23 @@ public class Main {
                 80
         );
 
+        Personagem p3 = new Personagem(
+                "Legolas",
+                ClassePersonagem.ARQUEIRO,
+                90
+        );
+
         System.out.println(p1);
+        p1.atacar();
+
+        System.out.println();
+
         System.out.println(p2);
+        p2.atacar();
+
+        System.out.println();
+
+        System.out.println(p3);
+        p3.atacar();
     }
 }

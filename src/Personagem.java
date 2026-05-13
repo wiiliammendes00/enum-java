@@ -10,6 +10,24 @@ public class Personagem {
         this.vida = vida;
     }
 
+    public void atacar() {
+
+        switch (classe) {
+
+            case GUERREIRO:
+                System.out.println(nome + " atacou com espada!");
+                break;
+
+            case MAGO:
+                System.out.println(nome + " lançou uma magia!");
+                break;
+
+            case ARQUEIRO:
+                System.out.println(nome + " disparou uma flecha!");
+                break;
+        }
+    }
+
     @Override
     public String toString() {
         return "Nome: " + nome +
